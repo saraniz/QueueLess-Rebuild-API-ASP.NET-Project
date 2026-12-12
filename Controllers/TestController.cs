@@ -1,19 +1,3 @@
-using Microsoft.AspNetCore.Mvc;
-
-namespace QueueLess.Controllers
-{
-    [ApiController] // mark this class as the api controller 
-    [Route("api/[controller]")] // this define the url pattern...in here use the controller name without the Controller suffix...so it will be api/test
-
-    // Provides useful functionality for building APIs, including methods for returning HTTP responses.
-    public class TestController : ControllerBase
-    {
-        [HttpGet] //specifies this action handle the get requests
-
-        // IActionResult Represents an HTTP action result. It allows you to return different response types and status codes. Ok() return http 200 ok
-        public IActionResult GetMessage()
-        {
-            return Ok("QueueLess API is Working!");
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:08634913c4a18278ed8ad458bf4d777572836efda6510217e2f7c93a8e1ab9b1
+size 797

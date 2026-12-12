@@ -1,21 +1,3 @@
-using System.ComponentModel.DataAnnotations;
-
-namespace QueueLess.DTOs.Auth
-{
-    public class UserRegisterDTO
-    {
-        [Required]
-        [StringLength(100)]
-        public string FullName {get; set;} = string.Empty;
-
-        [Required]
-        [EmailAddress]
-        [StringLength(250)]
-        public string Email {get; set;} = string.Empty;
-
-        [Required]
-        [StringLength(8)]
-        public string Password {get; set;} = string.Empty;
-
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:b03747840c07342094e316a37e519b3145437def5d46333880c1e94fa101a5f6
+size 483
