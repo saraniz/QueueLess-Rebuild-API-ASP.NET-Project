@@ -1,0 +1,6 @@
+@QueueLess_Rebuild_HostAddress = http://localhost:5123
+
+GET {{QueueLess_Rebuild_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
