@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:79cd243747f47f1aec309b63677708d38b370beb235734a3d9bb10bd41731238
-size 350
+namespace QueueLess.Models
+{
+    public class Service
+    {
+        public int Id {get; set;}
+
+        public required string ServiceName {get; set;}
+
+        public string Description {get; set;} = string.Empty;
+
+        public bool IsActive {get; set;} = true;
+
+        public DateTime CreatedAt {get; set;} = DateTime.UtcNow;
+    }
+}

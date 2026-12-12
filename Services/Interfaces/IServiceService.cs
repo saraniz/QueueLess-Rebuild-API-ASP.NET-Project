@@ -1,3 +1,31 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:1abefd3c61053394261ea0788088eb63625849440565de17ff1b4cc4377c2e76
-size 1077
+using QueueLess.DTOs.Service;
+using QueueLess.Models;
+
+namespace QueueLess.Services
+{
+    // IServiceService — Interface contract for service operations
+    // Defines what the ServiceService must do without specifying how.
+    // Following the same pattern as IAuthService: loose coupling and testability.
+
+    public interface IServiceService
+    {
+        // Get all services from the database
+        Task<List<ServiceDto>> GetAllServicesAsync();
+
+        // Get a single service by its ID
+        // Returns null if the service doesn't exist
+        Task<ServiceDto?> GetServiceByIdAsync(int id);
+
+        // Create a new service
+        // Takes a CreateServiceDto with the input data
+        Task<ServiceDto> CreateServiceAsync(CreateServiceDto dto);
+
+        // Update an existing service
+        // Returns null if the service doesn't exist
+        Task<ServiceDto?> UpdateServiceAsync(int id, UpdateServiceDto dto);
+
+        // Delete a service by its ID
+        // Returns true if deleted, false if not found
+        Task<bool> DeleteServiceAsync(int id);
+    }
+}
